@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Launch Mission</string>
+    <string name="parsing_error">Parsing error</string>
+    <string name="network_error_please_check_your_connection">Network error, please check your connection</string>
+    <string name="server_error">Server Error</string>
+    <string name="unauthorized_request">Unauthorized request</string>
+    <string name="forbidden_request">Forbidden request</string>
+    <string name="null_data">Empty data</string>
+    <string name="unknown_error">Unknown error</string>
+</resources>
